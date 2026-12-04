@@ -1,0 +1,111 @@
+rank,employer,employer_key,m1_current_signer_records,m1_via_title,m1_via_campaign_label_only,m2_share_of_current_employment_records,m2b_share_of_all_public_records,m3_records_per_reported_headcount,m3_denominator_headcount,headcount_as_of,headcount_scope,headcount_source,headcount_reliability,scope_or_time_flag,former_employment_records,employer_mapping
+1,NVIDIA,NVIDIA,6175,2255,3920,0.60385,0.04651,,unavailable,,,,,,907,alias_map
+2,TSMC,TSMC,480,480,0,0.04694,0.00362,,unavailable,,,,,,8,alias_map
+3,Amazon,Amazon,254,254,0,0.02484,0.00191,,unavailable,,,,,,4,alias_map
+4,Google (Alphabet),Google (Alphabet),251,251,0,0.02455,0.00189,,unavailable,,,,,,6,alias_map
+5,Meta,Meta,194,194,0,0.01897,0.00146,,unavailable,,,,,,2,alias_map
+6,Microsoft,Microsoft,190,190,0,0.01858,0.00143,,unavailable,,,,,,12,alias_map
+7,MediaTek,MediaTek,138,138,0,0.0135,0.00104,,unavailable,,,,,,0,alias_map
+8,Apple,Apple,133,133,0,0.01301,0.001,,unavailable,,,,,,0,alias_map
+9,ByteDance,ByteDance,87,87,0,0.00851,0.00066,,unavailable,,,,,,1,alias_map
+10,Micron,Micron,84,84,0,0.00821,0.00063,,unavailable,,,,,,0,alias_map
+11,AMD,AMD,84,84,0,0.00821,0.00063,,unavailable,,,,,,1,alias_map
+12,Tesla,Tesla,80,80,0,0.00782,0.0006,,unavailable,,,,,,4,alias_map
+13,Wistron,Wistron,66,66,0,0.00645,0.0005,,unavailable,,,,,,0,alias_map
+14,Foxconn (Hon Hai),Foxconn (Hon Hai),66,66,0,0.00645,0.0005,,unavailable,,,,,,3,alias_map
+15,Intel,Intel,56,56,0,0.00548,0.00042,,unavailable,,,,,,11,alias_map
+16,Samsung,Samsung,52,52,0,0.00509,0.00039,,unavailable,,,,,,0,alias_map
+17,SpaceX,SpaceX,49,49,0,0.00479,0.00037,,unavailable,,,,,,1,alias_map
+18,National Taiwan University,National Taiwan University,46,46,0,0.0045,0.00035,,unavailable,,,,,,0,alias_map
+19,Stanford University,Stanford University,46,46,0,0.0045,0.00035,,unavailable,,,,,,6,alias_map
+20,Cisco,Cisco,46,46,0,0.0045,0.00035,,unavailable,,,,,,4,alias_map
+21,Quanta Computer,Quanta Computer,46,46,0,0.0045,0.00035,,unavailable,,,,,,0,alias_map
+22,ASUS,ASUS,42,42,0,0.00411,0.00032,,unavailable,,,,,,0,alias_map
+23,Tencent,Tencent,41,41,0,0.00401,0.00031,,unavailable,,,,,,1,alias_map
+24,Oracle,Oracle,37,37,0,0.00362,0.00028,,unavailable,,,,,,0,alias_map
+25,IBM,IBM,37,37,0,0.00362,0.00028,,unavailable,,,,,,1,alias_map
+26,OpenAI,OpenAI,36,36,0,0.00352,0.00027,,unavailable,,,,,,1,alias_map
+27,Applied Materials,Applied Materials,34,34,0,0.00332,0.00026,,unavailable,,,,,,0,alias_map
+28,Delta Electronics,Delta Electronics,31,31,0,0.00303,0.00023,,unavailable,,,,,,0,alias_map
+29,National Yang Ming Chiao Tung University,National Yang Ming Chiao Tung University,31,31,0,0.00303,0.00023,,unavailable,,,,,,0,alias_map
+30,ASML,ASML,31,31,0,0.00303,0.00023,,unavailable,,,,,,1,alias_map
+31,Supermicro,Supermicro,31,31,0,0.00303,0.00023,,unavailable,,,,,,2,alias_map
+32,Alibaba,Alibaba,30,30,0,0.00293,0.00023,,unavailable,,,,,,1,alias_map
+33,Chunghwa Telecom,Chunghwa Telecom,29,29,0,0.00284,0.00022,,unavailable,,,,,,0,alias_map
+34,Dell,Dell,29,29,0,0.00284,0.00022,,unavailable,,,,,,2,alias_map
+35,Qualcomm,Qualcomm,29,29,0,0.00284,0.00022,,unavailable,,,,,,2,alias_map
+36,Uber,Uber,28,28,0,0.00274,0.00021,,unavailable,,,,,,0,alias_map
+37,Deloitte,Deloitte,28,28,0,0.00274,0.00021,,unavailable,,,,,,0,alias_map
+38,SAP,SAP,27,27,0,0.00264,0.0002,,unavailable,,,,,,1,alias_map
+39,Realtek,Realtek,27,27,0,0.00264,0.0002,,unavailable,,,,,,0,alias_map
+40,ASE Technology,ASE Technology,25,25,0,0.00244,0.00019,,unavailable,,,,,,1,alias_map
+41,HSBC,HSBC,25,25,0,0.00244,0.00019,,unavailable,,,,,,0,alias_map
+42,HKUST,HKUST,25,25,0,0.00244,0.00019,,unavailable,,,,,,0,alias_map
+43,UMC,UMC,25,25,0,0.00244,0.00019,,unavailable,,,,,,0,alias_map
+44,Siemens,Siemens,24,24,0,0.00235,0.00018,,unavailable,,,,,,0,alias_map
+45,Salesforce,Salesforce,24,24,0,0.00235,0.00018,,unavailable,,,,,,1,alias_map
+46,Citigroup,Citigroup,23,23,0,0.00225,0.00017,,unavailable,,,,,,2,alias_map
+47,ITRI (Industrial Technology Research Institute),ITRI (Industrial Technology Research Institute),23,23,0,0.00225,0.00017,,unavailable,,,,,,0,alias_map
+48,Compal,Compal,23,23,0,0.00225,0.00017,,unavailable,,,,,,0,alias_map
+49,SPIL,SPIL,23,23,0,0.00225,0.00017,,unavailable,,,,,,0,alias_map
+50,Morgan Stanley,Morgan Stanley,22,22,0,0.00215,0.00017,,unavailable,,,,,,1,alias_map
+51,Pegatron,Pegatron,22,22,0,0.00215,0.00017,,unavailable,,,,,,0,alias_map
+52,AUO,AUO,22,22,0,0.00215,0.00017,,unavailable,,,,,,0,alias_map
+53,Synopsys,Synopsys,21,21,0,0.00205,0.00016,,unavailable,,,,,,0,alias_map
+54,Broadcom,Broadcom,20,20,0,0.00196,0.00015,,unavailable,,,,,,1,alias_map
+55,EY,EY,20,20,0,0.00196,0.00015,,unavailable,,,,,,1,alias_map
+56,LinkedIn (Microsoft),LinkedIn (Microsoft),19,19,0,0.00186,0.00014,,unavailable,,,,,,0,alias_map
+57,Adobe,Adobe,19,19,0,0.00186,0.00014,,unavailable,,,,,,0,alias_map
+58,MSI (Micro-Star),MSI (Micro-Star),19,19,0,0.00186,0.00014,,unavailable,,,,,,0,alias_map
+59,Hugging Face,Hugging Face,18,18,0,0.00176,0.00014,,unavailable,,,,,,0,alias_map
+60,Columbia University,Columbia University,18,18,0,0.00176,0.00014,,unavailable,,,,,,0,alias_map
+61,UC Berkeley,UC Berkeley,18,18,0,0.00176,0.00014,,unavailable,,,,,,0,alias_map
+62,Accenture,Accenture,18,18,0,0.00176,0.00014,,unavailable,,,,,,1,alias_map
+63,University of Illinois Urbana-Champaign,University of Illinois Urbana-Champaign,17,17,0,0.00166,0.00013,,unavailable,,,,,,0,alias_map
+64,UCLA,UCLA,17,17,0,0.00166,0.00013,,unavailable,,,,,,3,alias_map
+65,Nokia,Nokia,17,17,0,0.00166,0.00013,,unavailable,,,,,,0,alias_map
+66,DBS,DBS,17,17,0,0.00166,0.00013,,unavailable,,,,,,0,alias_map
+67,ServiceNow,ServiceNow,16,16,0,0.00156,0.00012,,unavailable,,,,,,0,alias_map
+68,Wells Fargo,Wells Fargo,16,16,0,0.00156,0.00012,,unavailable,,,,,,1,alias_map
+69,New York University,New York University,16,16,0,0.00156,0.00012,,unavailable,,,,,,0,alias_map
+70,Marvell,Marvell,16,16,0,0.00156,0.00012,,unavailable,,,,,,0,alias_map
+71,HP,HP,16,16,0,0.00156,0.00012,,unavailable,,,,,,1,alias_map
+72,Walmart,Walmart,15,15,0,0.00147,0.00011,,unavailable,,,,,,0,alias_map
+73,Novatek,Novatek,15,15,0,0.00147,0.00011,,unavailable,,,,,,0,alias_map
+74,Lam Research,Lam Research,15,15,0,0.00147,0.00011,,unavailable,,,,,,0,alias_map
+75,Phison,Phison,14,14,0,0.00137,0.00011,,unavailable,,,,,,0,alias_map
+76,PSMC,PSMC,14,14,0,0.00137,0.00011,,unavailable,,,,,,0,alias_map
+77,GIGABYTE,GIGABYTE,13,13,0,0.00127,0.0001,,unavailable,,,,,,0,alias_map
+78,PwC,PwC,13,13,0,0.00127,0.0001,,unavailable,,,,,,0,alias_map
+79,Huawei,Huawei,12,12,0,0.00117,9e-05,,unavailable,,,,,,0,alias_map
+80,Purdue University,Purdue University,12,12,0,0.00117,9e-05,,unavailable,,,,,,0,alias_map
+81,Anthropic,Anthropic,12,12,0,0.00117,9e-05,,unavailable,,,,,,0,alias_map
+82,Zoom,Zoom,11,11,0,0.00108,8e-05,,unavailable,,,,,,0,alias_map
+83,KLA,KLA,11,11,0,0.00108,8e-05,,unavailable,,,,,,1,alias_map
+84,Capital One,Capital One,11,11,0,0.00108,8e-05,,unavailable,,,,,,0,alias_map
+85,Lite-On,Lite-On,11,11,0,0.00108,8e-05,,unavailable,,,,,,0,alias_map
+86,BMO,BMO,10,10,0,0.00098,8e-05,,unavailable,,,,,,0,alias_map
+87,Boeing,Boeing,10,10,0,0.00098,8e-05,,unavailable,,,,,,3,alias_map
+88,SLB,SLB,10,10,0,0.00098,8e-05,,unavailable,,,,,,0,alias_map
+89,Rutgers University,Rutgers University,10,10,0,0.00098,8e-05,,unavailable,,,,,,0,alias_map
+90,eBay,eBay,9,9,0,0.00088,7e-05,,unavailable,,,,,,0,alias_map
+91,Cornell University,Cornell University,9,9,0,0.00088,7e-05,,unavailable,,,,,,0,alias_map
+92,Cadence,Cadence,9,9,0,0.00088,7e-05,,unavailable,,,,,,0,alias_map
+93,Ericsson,Ericsson,9,9,0,0.00088,7e-05,,unavailable,,,,,,1,alias_map
+94,Scotiabank,Scotiabank,8,8,0,0.00078,6e-05,,unavailable,,,,,,0,alias_map
+95,AbbVie,AbbVie,8,8,0,0.00078,6e-05,,unavailable,,,,,,0,alias_map
+96,Yahoo,Yahoo,8,8,0,0.00078,6e-05,,unavailable,,,,,,0,alias_map
+97,Academia Sinica,Academia Sinica,8,8,0,0.00078,6e-05,,unavailable,,,,,,0,alias_map
+98,HPE,HPE,8,8,0,0.00078,6e-05,,unavailable,,,,,,1,alias_map
+99,Databricks,Databricks,7,7,0,0.00068,5e-05,,unavailable,,,,,,0,alias_map
+100,Pfizer,Pfizer,7,7,0,0.00068,5e-05,,unavailable,,,,,,0,alias_map
+101,Teradyne,Teradyne,7,7,0,0.00068,5e-05,,unavailable,,,,,,0,alias_map
+102,Waymo (Alphabet),Waymo (Alphabet),7,7,0,0.00068,5e-05,,unavailable,,,,,,0,alias_map
+103,Arm,Arm,7,7,0,0.00068,5e-05,,unavailable,,,,,,0,alias_map
+104,GitHub (Microsoft),GitHub (Microsoft),6,6,0,0.00059,5e-05,,unavailable,,,,,,0,alias_map
+105,Snowflake,Snowflake,6,6,0,0.00059,5e-05,,unavailable,,,,,,0,alias_map
+106,MiTAC,MiTAC,6,6,0,0.00059,5e-05,,unavailable,,,,,,0,alias_map
+107,Sanofi,Sanofi,6,6,0,0.00059,5e-05,,unavailable,,,,,,0,alias_map
+108,Novartis,Novartis,5,5,0,0.00049,4e-05,,unavailable,,,,,,0,alias_map
+109,Taipei Veterans General Hospital,Taipei Veterans General Hospital,5,5,0,0.00049,4e-05,,unavailable,,,,,,0,alias_map
+,Other employers (5 employers with <5 records each),_other,17,,,0.00166,0.00013,,n/a,,,,,,,rolled_up

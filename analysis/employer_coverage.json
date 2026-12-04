@@ -1,0 +1,26 @@
+{
+ "mode": "full",
+ "total_public_records": 132780,
+ "status_counts": {
+  "ambiguous_multiple_employers": 16,
+  "unknown_employer": 79870,
+  "unmapped_employer_text": 14499,
+  "current_employment": 10226,
+  "former_employment": 1001,
+  "blank_title": 3171,
+  "investor_or_shareholder_role": 14823,
+  "self_employed_student_retired_or_none": 4978,
+  "student": 3958,
+  "former_unmapped_employer_text": 203,
+  "ambiguous_label_conflict": 35
+ },
+ "m2_denominator_current_employment_with_employer": 10226,
+ "current_employment_via_campaign_label_only": 3920,
+ "distinct_employers": 114,
+ "min_cell_size": 5,
+ "employers_published": 109,
+ "other_rollup_records": 17,
+ "other_rollup_employers": 5,
+ "titles_with_contact_like_text": 346,
+ "employers_with_headcount": 0
+}

@@ -23,6 +23,7 @@ def alias_re(a):
 AL=[(re.compile(alias_re(a).pattern),c,a) for a,c in ALIASES]
 FORMER=re.compile(r"(?i)\b(former(ly)?|ex[- ]|retired|previously|prev\.?|alum(nus|ni|na)?|used to)\b|退休|前(?=\S)")
 INVESTOR=re.compile(r"(?i)\b(share ?holders?|stock ?holders?|investors?|retail|holder|long nvda|nvda (long|bull|holder)|individual)\b|股東|股东|投資人")
+STUDENT=re.compile(r"(?i)\b(student|undergrad(uate)?|ph\.?d\.? (student|candidate)|grad student)\b|學生|学生")
 SELF=re.compile(r"(?i)\b(self[- ]?employed|stealth|freelance|independent|consultant|retired|student|unemployed|homemaker|n/?a|none|private)\b")
 SEP=re.compile(r"\s*(?:\bat\b|@|,|/|\||\s[-–—]\s|\bof\b|\bfor\b)\s*",re.I)
 JUNK=set("""a an the inc inc. ltd ltd. llc corp co company the company self ceo cto cfo coo founder co-founder cofounder president engineer manager
@@ -56,10 +57,14 @@ def classify(r):
         fo=fallback_org(t)
         if fo: emp=canon_fallback(fo); method="title_parse_unmapped"
     is_former=bool(FORMER.search(t)); is_inv=bool(INVESTOR.search(t))
+    if STUDENT.search(t) and not is_former:
+        return dict(employer="",employer_method="",employment_status="student",employer_candidates=";".join(hits))
     if len(hits)>1:
         return dict(employer="",employer_method="alias_map",employment_status="ambiguous_multiple_employers",employer_candidates=";".join(hits))
     if emp=="NVIDIA" and is_inv and aff!="current_employee":
         return dict(employer="",employer_method=method,employment_status="investor_or_shareholder_role",employer_candidates="NVIDIA")
+    if method=="title_parse_unmapped":
+        return dict(employer="",employer_method=method,employment_status="former_unmapped_employer_text" if is_former else "unmapped_employer_text",employer_candidates=emp)
     if emp:
         if is_former: st="former_employment"
         elif aff=="current_employee" and emp!="NVIDIA": st="ambiguous_label_conflict"   # campaign says NVIDIA employee, title names another employer
@@ -103,6 +108,7 @@ if __name__=="__main__":
           m1_via_title=via[e]["alias_map"]+via[e]["title_parse_unmapped"],
           m1_via_campaign_label_only=via[e]["campaign_label_current_employee"],
           m2_share_of_current_employment_records=round(n/denom,5) if denom else "",
+          m2b_share_of_all_public_records=round(n/len(rows),5),
           m3_records_per_reported_headcount=round(n/hn_i,5) if hn_i else "",
           m3_denominator_headcount=hn if hn_i else "unavailable",
           headcount_as_of=h.get("as_of_date",""),headcount_scope=(h.get("scope_geography","")+" / "+h.get("scope_entity","")).strip(" /"),
@@ -111,7 +117,7 @@ if __name__=="__main__":
           former_employment_records=former.get(e,0),
           employer_mapping=("alias_map" if via[e]["alias_map"] or via[e]["campaign_label_current_employee"] else "title_parse_unmapped")))
     out.append(dict({k:"" for k in out[0]},rank="",employer=f"Other employers ({other_k} employers with <{MIN_CELL} records each)",employer_key="_other",
-        m1_current_signer_records=other_n,m2_share_of_current_employment_records=round(other_n/denom,5),m3_denominator_headcount="n/a",employer_mapping="rolled_up"))
+        m1_current_signer_records=other_n,m2_share_of_current_employment_records=round(other_n/denom,5),m2b_share_of_all_public_records=round(other_n/len(rows),5),m3_denominator_headcount="n/a",employer_mapping="rolled_up"))
     os.makedirs(f"{D}/analysis",exist_ok=True)
     with open(f"{D}/analysis/employer_rankings.csv","w",newline="") as f:
         w=csv.DictWriter(f,fieldnames=list(out[0].keys())); w.writeheader(); w.writerows(out)
@@ -120,6 +126,20 @@ if __name__=="__main__":
         current_employment_via_campaign_label_only=sum(1 for _,c in cur if c["employer_method"]=="campaign_label_current_employee"),
         distinct_employers=len(m1),min_cell_size=MIN_CELL,employers_published=len(out)-1,other_rollup_records=other_n,other_rollup_employers=other_k,
         titles_with_contact_like_text=sum(1 for r in rows if re.search(r"(?i)@\S+\.\w|\b\S+\.(com|net|org)\b|gmail|\+?\d[\d\s().-]{8,}\d",r.get("title") or "")),employers_with_headcount=sum(1 for o in out if o["m3_records_per_reported_headcount"]!=""))
+    DESC=dict(current_employment="Title (alias-mapped) or campaign current_employee label indicates a current employer; ranked",
+        former_employment="Title says former/retired/ex- at a mapped employer, or campaign former_employee label (NVIDIA)",
+        ambiguous_label_conflict="Campaign label says current NVIDIA employee but title names another employer",
+        ambiguous_multiple_employers="Title names 2+ mapped employers",
+        investor_or_shareholder_role="Title describes investor/shareholder role (incl. NVIDIA + investor wording)",
+        student="Title says student/PhD candidate",
+        self_employed_student_retired_or_none="Self-employed, freelance, retired, stealth, none, etc.",
+        unmapped_employer_text="UNASSIGNED: org-like text parsed from title but not in alias map (may be a real employer, a place, a role or noise)",
+        former_unmapped_employer_text="UNASSIGNED: as above with former/retired wording",
+        unknown_employer="UNASSIGNED: title present but no employer identifiable",
+        blank_title="UNASSIGNED: empty title field")
+    with open(f"{D}/analysis/employer_status_summary.csv","w",newline="") as f:
+        w=csv.writer(f); w.writerow(["employment_status","records","share_of_all_public_records","in_ranking_denominator","definition"])
+        for k,v in status.most_common(): w.writerow([k,v,round(v/len(rows),5),"yes" if k=="current_employment" else "no",DESC.get(k,"")])
     json.dump(cov,open(f"{D}/analysis/employer_coverage.json","w"),indent=1)
     print(json.dumps(cov,indent=1))
     for o in out[:30]: print(o["rank"],o["employer"],o["m1_current_signer_records"],o["m1_via_campaign_label_only"],o["m2_share_of_current_employment_records"])

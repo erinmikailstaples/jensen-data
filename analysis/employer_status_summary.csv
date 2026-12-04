@@ -1,0 +1,12 @@
+employment_status,records,share_of_all_public_records,in_ranking_denominator,definition
+unknown_employer,79870,0.60152,no,UNASSIGNED: title present but no employer identifiable
+investor_or_shareholder_role,14823,0.11164,no,Title describes investor/shareholder role (incl. NVIDIA + investor wording)
+unmapped_employer_text,14499,0.1092,no,"UNASSIGNED: org-like text parsed from title but not in alias map (may be a real employer, a place, a role or noise)"
+current_employment,10226,0.07701,yes,Title (alias-mapped) or campaign current_employee label indicates a current employer; ranked
+self_employed_student_retired_or_none,4978,0.03749,no,"Self-employed, freelance, retired, stealth, none, etc."
+student,3958,0.02981,no,Title says student/PhD candidate
+blank_title,3171,0.02388,no,UNASSIGNED: empty title field
+former_employment,1001,0.00754,no,"Title says former/retired/ex- at a mapped employer, or campaign former_employee label (NVIDIA)"
+former_unmapped_employer_text,203,0.00153,no,UNASSIGNED: as above with former/retired wording
+ambiguous_label_conflict,35,0.00026,no,Campaign label says current NVIDIA employee but title names another employer
+ambiguous_multiple_employers,16,0.00012,no,Title names 2+ mapped employers
