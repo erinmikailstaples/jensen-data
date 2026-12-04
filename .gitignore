@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+.handoff/
+
+# Raw responses and identifiable working tables require a privacy review.
+data/raw/*
+!data/raw/README.md
+data/restricted/
