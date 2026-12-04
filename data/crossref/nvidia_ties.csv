@@ -1,0 +1,41 @@
+org,signer,tie_type,tie_detail,tie_date,source_url,signing_publicly_confirmed,confirm_url
+SpaceX,Elon Musk,nvidia_investee,"NVIDIA 13F: 130,472,925 SPACE EXPLORATION TECHN CORP Class A shares (~$19.7B) at 9/30/2026; 122.8M at 6/30/2026. Stake arose from NVIDIA's xAI investment; SpaceX acquired xAI Feb 2026; SpaceX IPO Jun 2026",2026-09-30,https://www.sec.gov/Archives/edgar/data/1045810/000104581026000084/information_table.xml,press-reported (impersonation risk; own post not located),https://finance.yahoo.com/markets/stocks/articles/elon-musk-tom-lee-shopify-042453542.html
+SpaceX,Elon Musk,nvidia_investee,CNBC corroboration of stake and origin,2026-08-14,https://www.cnbc.com/2026/08/14/nvidia-discloses-21-billion-stake-in-spacex-at-end-of-second-quarter.html,press-reported,https://finance.yahoo.com/markets/stocks/articles/elon-musk-tom-lee-shopify-042453542.html
+SpaceX,Elon Musk,customer,"CNBC: SpaceX said it will exclusively use NVIDIA AI chips in its data centers",2026-08-14,https://www.cnbc.com/2026/08/14/nvidia-discloses-21-billion-stake-in-spacex-at-end-of-second-quarter.html,press-reported,
+xAI (now SpaceX),Elon Musk,nvidia_investee,"xAI $20B Series E with NVIDIA named among investors (headline-level)",2026-01-06,https://x.ai/news/series-e,press-reported,
+xAI (now SpaceX),Elon Musk,customer,"Colossus: 100,000 NVIDIA GPUs, Memphis",2024-10-28,https://www.servethehome.com/inside-100000-nvidia-gpu-xai-colossus-cluster-supermicro-helped-build-for-elon-musk/,press-reported,
+Tesla,Elon Musk,customer,"Cortex supercomputer, 50,000 GPUs (headline-level)",2025-02-10,https://www.datacenterdynamics.com/en/news/teslas-50000-gpu-cortex-supercomputer-went-live-in-q4-2024/,press-reported,
+Tesla,Elon Musk,competitor,"NVIDIA FY2026 10-K lists Tesla among firms designing in-house SoCs",2026-02-25,https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm,press-reported,
+Replit,Amjad Masad,none_found,,,,yes,https://www.cnbc.com/video/2026/11/24/replit-ceo-amjad-masad-jensen-huangs-return-backs-open-source-ai.html
+Atreides Management,Gavin Baker,investor_in_nvda,"13F: 1,476,231 NVDA shares ($337M) at 9/30/2026",2026-09-30,https://www.sec.gov/Archives/edgar/data/1777813/000177781326000013/ATREIDES13F09302026v2.xml,"co-signed separate Gerstner investor letter; petition signing unconfirmed",https://www.cnbc.com/2026/11/14/nvidia-investors-jensen-huang-return-board-letter.html
+Epic Games,Tim Sweeney,none_found,No citable tie retrieved,,,yes (public statement),https://www.pcguide.com/pro/news-pro/epic-games-ceo-tim-sweeney-says-nvidia-firing-jensen-huang-would-be-apple-firing-steve-jobs-level-of-idiocy/
+Databricks,Ali Ghodsi,nvidia_investee,"Series I at $43B incl. NVIDIA",2023-10-03,https://www.lw.com/en/news/2023/10/latham-watkins-advises-nvidia-on-investment-in-databricks,unconfirmed,
+Shopify,Tobias Lutke,partner,"Uses NVIDIA offerings; NVIDIA GTC session on Shopify inference",2026-10-23,https://www.nvidia.com/en-us/on-demand/session/gtcberlin26-sb61184/,yes,https://betakit.com/shopify-cohere-leaders-join-call-for-jensen-huang-to-be-reinstated-as-nvidia-ceo/
+Atoms (CloudKitchens),Travis Kalanick,none_found,,,,yes,https://www.businessinsider.com/travis-kalanick-jensen-huang-nvidia-hq-employee-walkout-2026-11
+Y Combinator,Garry Tan,none_found,,,,press-reported,https://www.hindustantimes.com/world-news/elon-musk-travis-kalanick-steve-chen-tech-leaders-backing-jensen-huangs-return-as-nvidia-ceo-101794935040578.html
+KBW Ventures,Khaled bin Alwaleed,none_found,,,,unconfirmed,
+Fundstrat,Thomas Lee,public_nvda_bull,"Public bullish NVDA calls (analyst; no documented holding)",2026-12-01,https://finance.yahoo.com/markets/stocks/articles/elon-musk-tom-lee-shopify-042453542.html,press-reported,https://finance.yahoo.com/markets/stocks/articles/elon-musk-tom-lee-shopify-042453542.html
+Hugging Face,Julien Chaumond,nvidia_investee,"NVIDIA in $235M round (2023)",2023,https://tbreak.com/nvidia-buys-hugging-face/,unconfirmed,
+Hugging Face,Julien Chaumond,acquisition_reported,"Reported NVIDIA deal to acquire HF (~$11.9-12.9B; sources differ). 8-K exists per events research; completion not verified",2026-09-02,https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm,unconfirmed,
+Cohere,Aidan Gomez,nvidia_investee,"$270M round with NVIDIA (2023)",2023-06-08,https://www.reuters.com/technology/ai-startup-cohere-raises-270-mln-nvidia-backed-funding-round-2023-06-08/,yes,https://betakit.com/shopify-cohere-leaders-join-call-for-jensen-huang-to-be-reinstated-as-nvidia-ceo/
+Prime Intellect,Vincent Weisser,partner,"NVIDIA Nemotron Coalition member (headline-level)",2026-06-04,https://www.primeintellect.ai/blog/nemotron-coalition,unconfirmed,
+OSS Capital,Joseph Jacks,none_found,,,,unconfirmed,
+Serve Robotics,Ali Kashani,nvidia_investee,"NVIDIA 13F: 3,727,033 shares mid/late 2024; exited by 12/31/2024",2024-06-30,https://www.sec.gov/Archives/edgar/data/1045810/000104581024000256/,unconfirmed,
+Vercel,Guillermo Rauch,none_found,,,,unconfirmed,
+Figure AI,Brett Adcock,nvidia_investee,"$675M Series B incl. NVIDIA (headline-level)",2024-02-29,https://www.reuters.com/technology/robotics-startup-figure-raises-675-mln-microsoft-nvidia-other-big-techs-2024-02-29/,unconfirmed,
+Binance,Yi He,none_found,,,,press-reported,https://www.livemint.com/companies/news/elon-musk-tim-sweeney-want-jensen-huang-back-at-nvidia-as-ceo-who-else-is-backing-his-return-full-list-11794829006898.html
+Cribl,Clint Sharp,none_found,,,,unconfirmed,
+PrizePicks,Mike Ybarra,none_found,,,,press-reported,https://www.livemint.com/companies/news/elon-musk-tim-sweeney-want-jensen-huang-back-at-nvidia-as-ceo-who-else-is-backing-his-return-full-list-11794829006898.html
+Chainlink Labs,Sergey Nazarov,none_found,,,,unconfirmed,
+New Street Research,Pierre Ferragu,public_nvda_bull,"Public 'buy' case for NVDA (research rating, not holding)",2026-11-17,https://www.bloomberg.com/news/videos/2026-11-17/ferragu-sees-strong-case-to-buy-nvidia-shares-video,unconfirmed,
+Sequoia Capital,Shaun Maguire,none_found,"1993 NVIDIA investment widely known; no citable URL retrieved",,,unconfirmed,
+Turing,Jonathan Siddharth,none_found,,,,unconfirmed,
+Insilico Medicine,Alex Zhavoronkov,none_found,,,,unconfirmed,
+Boom Supersonic,Blake Scholl,none_found,,,,press-reported,https://www.livemint.com/companies/news/elon-musk-tim-sweeney-want-jensen-huang-back-at-nvidia-as-ceo-who-else-is-backing-his-return-full-list-11794829006898.html
+South Park Commons,Aditya Agarwal,none_found,,,,unconfirmed,
+YouTube co-founder,Steve Chen,none_found,,,,press-reported,https://www.livemint.com/companies/news/elon-musk-tim-sweeney-want-jensen-huang-back-at-nvidia-as-ceo-who-else-is-backing-his-return-full-list-11794829006898.html
+37signals,David Heinemeier Hansson,none_found,,,,unconfirmed,
+Jina AI,Han Xiao,none_found,"Acquired by Elastic (Oct 2025), not NVIDIA",2025-10-09,https://www.businesswire.com/news/home/20251009619654/en/Elastic-Completes-Acquisition-of-Jina-AI-a-Leader-in-Frontier-Models-for-Multimodal-and-Multilingual-Search,unconfirmed,
+Celesta Capital,Anand Chandrasekaran,none_found,,,,unconfirmed,
+Hack VC,Harrison Dahme,none_found,,,,unconfirmed,
+Founder ETFs,Lauren Cassidy,none_found,"ETF NVDA holding not confirmed",,,yes (public statement),https://finance.yahoo.com/video/nvidia-leave-door-open-jensen-212921609.html
