@@ -1,7 +1,12 @@
-# Scraped signer data is not committed until the publication decision is made
-data/raw/
-raw/
+.DS_Store
+__pycache__/
+.handoff/
+
+# Raw responses and identifiable working tables require a privacy review.
+# Scraped signer data is not committed until the publication decision is made.
+data/raw/*
+!data/raw/README.md
+data/restricted/
+/raw/
 *.json.gz
 signees.csv
-__pycache__/
-.DS_Store
