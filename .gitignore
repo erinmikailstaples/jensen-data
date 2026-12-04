@@ -7,6 +7,6 @@ __pycache__/
 data/raw/*
 !data/raw/README.md
 data/restricted/
-raw/
+/raw/
 *.json.gz
 signees.csv
