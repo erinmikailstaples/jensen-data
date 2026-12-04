@@ -1,0 +1,85 @@
+alias,canonical,scope_note
+nvidia,NVIDIA,
+nvidia corporation,NVIDIA,
+nvda,NVIDIA,ticker; often used by shareholders - see investor rule
+輝達,NVIDIA,zh-TW
+英伟达,NVIDIA,zh-CN
+wwfo,NVIDIA,NVIDIA Worldwide Field Ops (internal org name)
+google,Google (Alphabet),
+google deepmind,Google (Alphabet),DeepMind is an Alphabet unit
+deepmind,Google (Alphabet),
+alphabet,Google (Alphabet),
+youtube,Google (Alphabet),YouTube is an Alphabet subsidiary
+waymo,Waymo (Alphabet),separate Alphabet subsidiary kept distinct
+amazon,Amazon,
+aws,Amazon,AWS rolled into Amazon
+amazon web services,Amazon,
+tsmc,TSMC,
+台積電,TSMC,zh-TW
+taiwan semiconductor,TSMC,
+meta,Meta,
+facebook,Meta,
+instagram,Meta,
+microsoft,Microsoft,
+msft,Microsoft,
+linkedin,LinkedIn (Microsoft),Microsoft subsidiary kept distinct
+github,GitHub (Microsoft),Microsoft subsidiary kept distinct
+apple,Apple,
+apple inc,Apple,
+mediatek,MediaTek,
+mtk,MediaTek,
+聯發科,MediaTek,zh-TW
+tesla,Tesla,
+spacex,SpaceX,
+space x,SpaceX,
+xai,xAI,
+micron,Micron,
+broadcom,Broadcom,
+amd,AMD,
+advanced micro devices,AMD,
+intel,Intel,
+qualcomm,Qualcomm,
+asml,ASML,
+applied materials,Applied Materials,
+amat,Applied Materials,
+cisco,Cisco,
+bytedance,ByteDance,
+tiktok,ByteDance,TikTok is a ByteDance unit (US entity status changed 2026 - verify)
+openai,OpenAI,
+anthropic,Anthropic,
+quanta,Quanta Computer,
+廣達,Quanta Computer,zh-TW
+oracle,Oracle,
+samsung,Samsung,
+foxconn,Foxconn (Hon Hai),
+hon hai,Foxconn (Hon Hai),
+鴻海,Foxconn (Hon Hai),zh-TW
+wistron,Wistron,
+緯創,Wistron,zh-TW
+asus,ASUS,
+華碩,ASUS,zh-TW
+delta electronics,Delta Electronics,
+台達電,Delta Electronics,zh-TW
+supermicro,Supermicro,
+super micro,Supermicro,
+marvell,Marvell,
+arm,Arm,ambiguous English word - only matched when title has an org separator before it
+salesforce,Salesforce,
+ibm,IBM,
+uber,Uber,
+netflix,Netflix,
+adobe,Adobe,
+synopsys,Synopsys,
+cadence,Cadence,
+dell,Dell,
+hpe,HPE,
+hewlett packard enterprise,HPE,
+instacart,Instacart,
+ebay,eBay,
+morgan stanley,Morgan Stanley,
+deloitte,Deloitte,
+tencent,Tencent,
+alibaba,Alibaba,
+huawei,Huawei,
+databricks,Databricks,
+hugging face,Hugging Face,

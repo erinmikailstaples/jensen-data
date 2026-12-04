@@ -10,8 +10,9 @@ endorsement, proof of identity, or evidence of wrongdoing.
 
 ## Status
 
-Repository scaffolding established December 4, 2026. **No signer dataset, social
-dataset, findings, or verified collection snapshot has been published here yet.**
+Work in progress. Repository scaffolding established December 4, 2026; collection
+scripts and early research notes are in the repository, but **no signer dataset,
+social dataset, findings, or verified collection snapshot has been published yet.**
 Source documents are listed in [the source register](sources/README.md); an entry
 does not mean its contents have been independently verified.
 
@@ -37,6 +38,35 @@ cross-reference tables, `social_posts.csv`, `signer_social_links.csv`, charts,
 `findings.md`, and `social_findings.md`. These names reserve output locations,
 not claims that collection is complete. Headers, scripts, and release inventories
 must be reconciled with the producing teams before a dataset is released.
+
+## Source endpoints
+
+- `GET https://standwithjensen.com/api/signatures?page=N`: public, unauthenticated
+  JSON, 100 records per page; robots.txt says `Allow: /`. Fields: `id, name, title,
+  affiliation, testimonial, photoUrl, createdAt`. **Titles and affiliations are
+  self-reported and unverified.** List order is set by the organizers, not by time.
+- `GET https://standwithjensen.com/api/campaign`: campaign totals (on 2026-12-04:
+  206,610 total and 132,780 public, as reported by the endpoint).
+
+## Current pipeline
+
+| Script | What it does | Current output |
+| --- | --- | --- |
+| `scripts/scrape.py` | Sequential, resumable pagination at about 1 req/s; one JSON file per page plus scrape metadata | `raw/` (ignored) |
+| `scripts/clean.py` | Builds signer table with rule-based derived columns | `signees.csv` (ignored pending publication decision) |
+| `scripts/crossref_lda.py` | Senate LDA filings for signer-linked organizations | `lda_filings.csv` |
+| `scripts/employers.py`, `scripts/chart_employers.py` | Employer rankings and chart ([method](docs/employer-rankings.md)) | `analysis/` |
+
+Run in order: `python3 scripts/scrape.py && python3 scripts/clean.py`.
+
+These scripts currently write to the repository root rather than the
+`data/raw/`, `data/restricted/`, and `data/processed/` layout above; output paths
+should be reconciled before a release. Other material already in the repository:
+[events timeline](data/events.csv), [NVIDIA ties for signer-led organizations](data/crossref/nvidia_ties.csv),
+[employer aliases](reference/employer_aliases.csv), and notes on
+[ownership](docs/ownership.md), [Megaspeed](docs/megaspeed.md),
+[solutions research](docs/solutions-research.md), and the
+[counter-survey](docs/counter-survey.md).
 
 ## Cite and reuse
 
