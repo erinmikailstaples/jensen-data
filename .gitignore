@@ -1,0 +1,7 @@
+# Scraped signer data is not committed until the publication decision is made
+data/raw/
+raw/
+*.json.gz
+signees.csv
+__pycache__/
+.DS_Store
