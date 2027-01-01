@@ -1,0 +1,15 @@
+date,deadline,what,label,source_url
+2027-01-01,Jan 1 · S.6088,Ten-day clock runs out; AP reports the bill becomes law without a signature (outcome not verified until Jan 2),reported,https://www.dailyherald.com/2026/12/28/trump-chip-export-control-bill/
+2027-01-03,Jan 3 · Booker,Deadline Sen. Booker set for NVIDIA’s board to answer his follow-up questions,confirmed,https://www.booker.senate.gov/imo/media/doc/12172026_sen_bookers_reply_to_121626_response_to_112526preserverationrequestfinal.pdf
+2027-01-03,Jan 3 · Sine die,119th Congress adjourns; unpassed bills die,confirmed,https://www.dailypress.senate.gov/monday-december-28-2026/
+2027-01-10,Jan 10 · Affiliates,BIS stay on the Affiliates Rule ends unless extended again,confirmed,https://www.federalregister.gov/documents/2026/11/09/2026-22793/extension-of-the-suspension-of-expansion-of-end-user-controls-for-affiliates-of-certain-listed
+2027-01-12,Jan 12 · 14a-8,Last day to submit a stockholder proposal for NVIDIA’s 2027 proxy,confirmed,https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/nvda-20260512.htm
+2027-01-19,Jan 19 · Comments,Comments close on the BIS remote-access rule (docket BIS-2026-0628),confirmed,https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors
+2027-01-20,Jan 20 · LDA,"Oct–Dec lobbying reports due, after the Congress has ended",confirmed,https://www.law.cornell.edu/uscode/text/2/1604
+2027-02-07,~Feb 7 · Lutnick,Approximate: Lutnick’s written answers to Senate Banking (45 days; may slip),reported,https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/
+2027-02-16,Feb 16 · Comments,Comments close on BIS quantum and semiconductor controls (BIS-2026-0265),confirmed,https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies
+2027-02-22,Feb 22 · Megaspeed,Megaspeed case resumes in a Singapore court,reported,https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693
+2027-05-31,"May 31, 2027","150 days: Commerce and State certify allied chip-equipment controls (S.6088 §3; only if enacted Jan 1, 2027)",conditional,https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm
+2027-07-30,"Jul 30, 2027","210 days: chip-security assessment report, made “in robust consultation with the public” (S.6088 §4; only if enacted Jan 1, 2027)",conditional,https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm
+2027-09-28,"Sep 28, 2027","270 days: proposed chip-security rules, which must “solicit public feedback” (S.6088 §4; only if enacted Jan 1, 2027)",conditional,https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm
+2028-01-01,"Jan 1, 2028","One year: chip-security requirement in force (S.6088 §4; only if enacted Jan 1, 2027)",conditional,https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm

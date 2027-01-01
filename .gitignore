@@ -4,9 +4,12 @@ __pycache__/
 
 # Raw responses and identifiable working tables require a privacy review.
 # Scraped signer data is not committed until the publication decision is made.
-data/raw/*
-!data/raw/README.md
+raw/
 data/restricted/
-/raw/
 *.json.gz
 signees.csv
+social_posts.csv
+signer_social_links.csv
+site/node_modules/
+site/screenshots/
+site/verification.json

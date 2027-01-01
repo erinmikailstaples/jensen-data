@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Say it with your chest//Deadlines//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270112-0@jensen-data.fly.dev
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:NVIDIA stockholder-proposal deadline (Rule 14a-8)
+DESCRIPTION:Confirmed. Source: https://www.sec.gov/Archives/edgar/data/10
+ 45810/000104581026000036/nvda-20260512.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:20270119-1@jensen-data.fly.dev
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Comments close: BIS remote-access rule (BIS-2026-0628)
+DESCRIPTION:Confirmed. How to comment: https://www.federalregister.gov/do
+ cuments/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semic
+ onductors
+END:VEVENT
+BEGIN:VEVENT
+UID:20270120-2@jensen-data.fly.dev
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Q4 2026 lobbying reports due (LDA)
+DESCRIPTION:Confirmed. Search filings at https://lda.gov/ . Statute: http
+ s://www.law.cornell.edu/uscode/text/2/1604
+END:VEVENT
+BEGIN:VEVENT
+UID:20270216-3@jensen-data.fly.dev
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Comments close: BIS quantum/semiconductor controls (BIS-2026-0265
+ )
+DESCRIPTION:Confirmed. https://www.federalregister.gov/documents/2026/12/
+ 15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and
+ -semiconductor-technologies
+END:VEVENT
+BEGIN:VEVENT
+UID:20270730-4@jensen-data.fly.dev
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:CONDITIONAL: S.6088 chip-security assessment due
+DESCRIPTION:Only if S.6088 became law Jan 1\, 2027. Must include robust c
+ onsultation with the public (§4). https://www.govinfo.gov/content/pkg/B
+ ILLS-119s6088enr/html/BILLS-119s6088enr.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:20270928-5@jensen-data.fly.dev
+DTSTAMP:20261228T120000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:CONDITIONAL: S.6088 proposed chip-security rules due
+DESCRIPTION:Only if S.6088 became law Jan 1\, 2027. Must solicit public f
+ eedback (§4). https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/htm
+ l/BILLS-119s6088enr.htm
+END:VEVENT
+END:VCALENDAR

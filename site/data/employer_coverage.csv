@@ -1,0 +1,12 @@
+classification,records
+ambiguous_multiple_employers,16
+unknown_employer,79870
+unmapped_employer_text,14499
+current_employment,10103
+former_employment,999
+blank_title,3171
+investor_or_shareholder_role,14823
+self_employed_student_retired_or_none,4978
+student,3958
+ambiguous_label_conflict,160
+former_unmapped_employer_text,203

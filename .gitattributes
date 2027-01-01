@@ -1,0 +1,5 @@
+# Keep checksum inputs and the shipped data downloads byte-for-byte.
+/db/source/** -text whitespace=cr-at-eol
+/db/source/senators-statements.csv whitespace=cr-at-eol,-blank-at-eol
+/site/data/*.csv -text whitespace=cr-at-eol
+/site/data/*.ics -text whitespace=cr-at-eol

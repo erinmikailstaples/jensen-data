@@ -10,9 +10,10 @@ endorsement, proof of identity, or evidence of wrongdoing.
 
 ## Status
 
-Work in progress. Repository scaffolding established December 4, 2026; collection
-scripts and early research notes are in the repository, but **no signer dataset,
-social dataset, findings, or verified collection snapshot has been published yet.**
+This snapshot includes the static data story, a reproducible SQLite research
+database, and supporting research. Private social records and signer match
+tables are not part of the release. S.6088 remains **REPORTED / unresolved**
+pending the January 2 update.
 Source documents are listed in [the source register](sources/README.md); an entry
 does not mean its contents have been independently verified.
 
@@ -25,19 +26,32 @@ not established findings. Read the [methodology](METHODOLOGY.md),
 
 | Location | Purpose |
 | --- | --- |
-| [data/raw/](data/raw/README.md) | Local, unmodified response archives; ignored by Git |
+| [Raw collection guide](data/RAW_COLLECTION.md) | Local, unmodified response archives; ignored by Git |
 | `data/restricted/` | Ignored local working tables; never a public release location |
 | [data/processed/](data/processed/README.md) | Privacy-reviewed datasets and evidence tables |
 | [sources/](sources/README.md) | Public primary documents and source register |
 | [scripts/](scripts/README.md) | Collection and transformation code as it becomes available |
 | [charts/](charts/README.md) | Reviewed visualizations with reproducible inputs |
 | [CHANGELOG.md](CHANGELOG.md) | Dated collection and publication history |
+| [site/](site/README.md) | Static story, methodology, data downloads, and verification |
+| [db/](#database) | SQLite and checksum-pinned research inputs |
+| [Social findings](docs/research/social_findings.md) | Narrative, coverage limits, and aggregate charts |
 
-Expected deliverables include `signees.csv`, `events.csv`, institutional
-cross-reference tables, `social_posts.csv`, `signer_social_links.csv`, charts,
-`findings.md`, and `social_findings.md`. These names reserve output locations,
-not claims that collection is complete. Headers, scripts, and release inventories
-must be reconciled with the producing teams before a dataset is released.
+## Database
+
+`db/jensen.db` contains the regulation gap scorecard, watch calendar, public
+senator statements and Congressional Record speeches, institutional aggregates,
+and private social engagement aggregates. Rebuild and validate locally:
+
+```sh
+(cd db/source && shasum -a 256 -c SHA256SUMS)
+python3 scripts/build_db.py
+python3 scripts/check_publication.py  # scans only the Git index, not local caches
+```
+
+See [the publication data dictionary](DATA_DICTIONARY.md#publication-database)
+for the SQLite tables and suppression rules. In particular, aggregate campaign
+money is contextual and is not evidence of influence or motive.
 
 ## Source endpoints
 

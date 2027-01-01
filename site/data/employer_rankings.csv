@@ -1,0 +1,111 @@
+rank,employer,employer_key,m1_current_signer_records,m1_via_title,m1_via_campaign_label_only,m2_share_of_current_employment_records,m2b_share_of_all_public_records,m3_records_per_reported_headcount,m3_records_per_1000_reported_headcount,m3_denominator_headcount,headcount_as_of,headcount_scope,headcount_source,headcount_reliability,scope_or_time_flag,former_employment_records,employer_mapping
+1,NVIDIA,NVIDIA,6120,2200,3920,0.60576,0.04609,0.14571,145.71,42000,2026-01-25,global / parent consolidated,https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm,high,NOT COMPARABLE: 3920 checkbox-only assignments; TIME: headcount as of 2026-01-25; signatures Nov-Dec 2026,907,alias_map
+2,TSMC,TSMC,479,479,0,0.04741,0.00361,0.00529,5.29,90557,2025-12-31,global / parent consolidated,https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm,high,TIME: headcount as of 2025-12-31; signatures Nov-Dec 2026,8,alias_map
+3,Amazon,Amazon,247,247,0,0.02445,0.00186,0.00016,0.16,1576000,2025-12-31,global / parent consolidated,https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm,high,SCOPE: includes fulfillment/warehouse/delivery workforce; not comparable to tech-only headcounts; TIME: headcount as of 2025-12-31; signatures Nov-Dec 2026,suppressed (<5),alias_map
+4,Google (Alphabet),Google (Alphabet),241,241,0,0.02385,0.00182,0.00126,1.26,190820,2025-12-31,global / parent consolidated (Alphabet incl. Other Bets),https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm,high,SCOPE: Alphabet-wide denominator; numerator excludes Waymo/other separately mapped Alphabet units; TIME: headcount as of 2025-12-31; signatures Nov-Dec 2026,6,alias_map
+5,Meta,Meta,189,189,0,0.01871,0.00142,0.0024,2.4,78865,2025-12-31,global / parent consolidated,https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm,high,TIME: headcount as of 2025-12-31; signatures Nov-Dec 2026,suppressed (<5),alias_map
+6,Microsoft,Microsoft,186,186,0,0.01841,0.0014,0.00083,0.83,223000,2026-06-30,"global / parent consolidated (incl. LinkedIn, GitHub, Activision)",https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm,high,"SCOPE: denominator includes LinkedIn/GitHub, which are counted as separate employers in the numerator; TIME: headcount as of 2026-06-30; signatures Nov-Dec 2026",12,alias_map
+7,MediaTek,MediaTek,138,138,0,0.01366,0.00104,0.00604,6.04,22854,2026-02-28,global / as presented in annual report (parent vs group not stated),https://www.mediatek.com/hubfs/728015/MediaTek%20Assets/Pdfs/Annual%20Reports/2025-English-Annual-Report.pdf,medium,SCOPE: parent vs group unclear; TIME: headcount as of 2026-02-28; signatures Nov-Dec 2026,0,alias_map
+8,Apple,Apple,126,126,0,0.01247,0.00095,0.00075,0.75,167000,2026-09-26,global / parent consolidated,https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm,high,BASIS: FTE not headcount; TIME: headcount as of 2026-09-26; signatures Nov-Dec 2026,0,alias_map
+9,Micron,Micron,84,84,0,0.00831,0.00063,0.00138,1.38,61000,2026-09-03,global / parent consolidated,https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm,high,TIME: headcount as of 2026-09-03; signatures Nov-Dec 2026,0,alias_map
+10,ByteDance,ByteDance,83,83,0,0.00822,0.00063,,,withheld_low_reliability,2025-08-02,global / parent (private),https://www.scmp.com/tech/big-tech/article/3320488/tiktok-owner-bytedance-finds-median-service-length-employees-about-3-years,low,LOW RELIABILITY: no official filing; M3 withheld; TIME: headcount as of 2025-08-02; signatures Nov-Dec 2026,suppressed (<5),alias_map
+11,Tesla,Tesla,79,79,0,0.00782,0.00059,0.00059,0.59,134785,2025-12-31,global / parent consolidated,https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm,high,TIME: headcount as of 2025-12-31; signatures Nov-Dec 2026,suppressed (<5),alias_map
+12,AMD,AMD,76,76,0,0.00752,0.00057,0.00245,2.45,31000,2025-12-27,global / parent consolidated,https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm,high,TIME: headcount as of 2025-12-27; signatures Nov-Dec 2026,suppressed (<5),alias_map
+13,Wistron,Wistron,66,66,0,0.00653,0.0005,,,unavailable,,,,unavailable,Source site blocked; secondary figure not checked,0,alias_map
+14,Foxconn (Hon Hai),Foxconn (Hon Hai),66,66,0,0.00653,0.0005,0.0001,0.1,648492,2025-12-31,global / as presented in annual report (parent vs group not stated),https://image.honhai.com/upload/202605/financy_by_year/2025_Annual_Report_20260523_7728.pdf,medium,SCOPE: includes ~458k factory operators; group-wide figure may exceed 1M (unverified); TIME: headcount as of 2025-12-31; signatures Nov-Dec 2026,suppressed (<5),alias_map
+15,Intel,Intel,55,55,0,0.00544,0.00041,0.00065,0.65,85100,2025-12-27,global / parent consolidated (incl. Mobileye),https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm,high,TIME: headcount as of 2025-12-27; signatures Nov-Dec 2026,11,alias_map
+16,Samsung,Samsung,51,51,0,0.00505,0.00038,0.0002,0.2,259149,2025-12-31,global / Samsung Electronics with subsidiaries (excl. other Samsung Group affiliates),https://news.samsung.com/global/fast-facts,medium,SCOPE: numerator 'Samsung' may include other Samsung Group affiliates; TIME: headcount as of 2025-12-31; signatures Nov-Dec 2026,0,alias_map
+17,SpaceX,SpaceX,48,48,0,0.00475,0.00036,0.00212,2.12,22621,2026-04-30,"global / parent consolidated (incl. xAI 3,173)",https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20EU%20Prospectus%20%28Approved%20by%20Bafin%29%20-%20June%205%2C%202026.pdf,high,"SCOPE: denominator includes xAI, which is a separate employer in the numerator; TIME: headcount as of 2026-04-30; signatures Nov-Dec 2026",suppressed (<5),alias_map
+18,National Taiwan University,National Taiwan University,46,46,0,0.00455,0.00035,,,unavailable,,,,,,0,alias_map
+19,Cisco,Cisco,46,46,0,0.00455,0.00035,0.00056,0.56,82400,2026-07-25,global / parent consolidated,https://www.sec.gov/Archives/edgar/data/858877/000085887726000132/csco-20260725.htm,high,TIME: headcount as of 2026-07-25; signatures Nov-Dec 2026,suppressed (<5),alias_map
+20,Quanta Computer,Quanta Computer,46,46,0,0.00455,0.00035,,,unavailable,,,,unavailable,Source site blocked; secondary figure not checked,0,alias_map
+21,Stanford University,Stanford University,44,44,0,0.00436,0.00033,,,unavailable,,,,,,6,alias_map
+22,ASUS,ASUS,42,42,0,0.00416,0.00032,0.00248,2.48,16940,2025-12-31,global / parent consolidated,https://csr.asus.com/files/reports/ASUS_Detailed_2025_EN.pdf,medium,TIME: headcount as of 2025-12-31; signatures Nov-Dec 2026,0,alias_map
+23,Tencent,Tencent,40,40,0,0.00396,0.0003,,,unavailable,,,,,,suppressed (<5),alias_map
+24,IBM,IBM,37,37,0,0.00366,0.00028,0.00014,0.14,264300,2025-12-31,global / IBM + wholly owned subsidiaries,https://www.sec.gov/Archives/edgar/data/51143/000005114326000010/ibm-20251231_d2.htm,high,TIME: headcount as of 2025-12-31; signatures Nov-Dec 2026,suppressed (<5),alias_map
+25,Oracle,Oracle,36,36,0,0.00356,0.00027,0.00026,0.26,141000,2026-05-31,global / parent consolidated,https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm,high,TIME: headcount as of 2026-05-31; signatures Nov-Dec 2026,0,alias_map
+26,Applied Materials,Applied Materials,34,34,0,0.00337,0.00026,0.00093,0.93,36500,2025-10-26,global / parent consolidated,https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm,high,TIME: headcount as of 2025-10-26; signatures Nov-Dec 2026,0,alias_map
+27,OpenAI,OpenAI,33,33,0,0.00327,0.00025,,,withheld_low_reliability,2026-03-21,global / parent (private),https://www.ft.com/content/7ffea5b4-e8bc-47cd-adb4-257f84c8028b,low,LOW RELIABILITY: source not opened; M3 withheld; TIME: headcount as of 2026-03-21; signatures Nov-Dec 2026,suppressed (<5),alias_map
+28,Delta Electronics,Delta Electronics,31,31,0,0.00307,0.00023,0.00039,0.39,80408,2025-12-31,global / parent consolidated,https://filecenter.deltaww.com/about/download/2025_Delta_ESG_Report_EN.pdf,medium,TIME: headcount as of 2025-12-31; signatures Nov-Dec 2026,0,alias_map
+29,National Yang Ming Chiao Tung University,National Yang Ming Chiao Tung University,31,31,0,0.00307,0.00023,,,unavailable,,,,,,0,alias_map
+30,ASML,ASML,31,31,0,0.00307,0.00023,0.0007,0.7,44000,2025-12-31,global / parent consolidated,https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm,high,BASIS: FTE; TIME: headcount as of 2025-12-31; signatures Nov-Dec 2026,suppressed (<5),alias_map
+31,Supermicro,Supermicro,31,31,0,0.00307,0.00023,0.00443,4.43,7000,2026-06-30,global / parent consolidated,https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm,high,"BASIS: floor value, ratio is an upper bound; TIME: headcount as of 2026-06-30; signatures Nov-Dec 2026",suppressed (<5),alias_map
+32,Alibaba,Alibaba,30,30,0,0.00297,0.00023,,,unavailable,,,,,,suppressed (<5),alias_map
+33,Chunghwa Telecom,Chunghwa Telecom,29,29,0,0.00287,0.00022,,,unavailable,,,,,,0,alias_map
+34,Dell,Dell,29,29,0,0.00287,0.00022,0.0003,0.3,97000,2026-01-30,global / parent consolidated,https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm,high,TIME: headcount as of 2026-01-30; signatures Nov-Dec 2026,suppressed (<5),alias_map
+35,Uber,Uber,28,28,0,0.00277,0.00021,0.00082,0.82,34000,2025-12-31,global / parent consolidated,https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/uber-20251231.htm,high,TIME: headcount as of 2025-12-31; signatures Nov-Dec 2026,0,alias_map
+36,Deloitte,Deloitte,27,27,0,0.00267,0.0002,,,unavailable,,,,,,0,alias_map
+37,Qualcomm,Qualcomm,27,27,0,0.00267,0.0002,0.00047,0.47,57000,2026-09-27,global / parent consolidated,https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm,high,BASIS: includes part-time/temporary; TIME: headcount as of 2026-09-27; signatures Nov-Dec 2026,suppressed (<5),alias_map
+38,Realtek,Realtek,27,27,0,0.00267,0.0002,,,unavailable,,,,,,0,alias_map
+39,SAP,SAP,26,26,0,0.00257,0.0002,,,unavailable,,,,,,suppressed (<5),alias_map
+40,ASE Technology,ASE Technology,25,25,0,0.00247,0.00019,,,unavailable,,,,,,suppressed (<5),alias_map
+41,HSBC,HSBC,25,25,0,0.00247,0.00019,,,unavailable,,,,,,0,alias_map
+42,UMC,UMC,25,25,0,0.00247,0.00019,,,unavailable,,,,,,0,alias_map
+43,Siemens,Siemens,24,24,0,0.00238,0.00018,,,unavailable,,,,,,0,alias_map
+44,Citigroup,Citigroup,23,23,0,0.00228,0.00017,,,unavailable,,,,,,suppressed (<5),alias_map
+45,ITRI (Industrial Technology Research Institute),ITRI (Industrial Technology Research Institute),23,23,0,0.00228,0.00017,,,unavailable,,,,,,0,alias_map
+46,Salesforce,Salesforce,23,23,0,0.00228,0.00017,0.00028,0.28,83334,2026-01-31,"global / parent consolidated (incl. Slack, Tableau, MuleSoft)",https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/crm-20260131.htm,high,TIME: headcount as of 2026-01-31; signatures Nov-Dec 2026,suppressed (<5),alias_map
+47,Compal,Compal,23,23,0,0.00228,0.00017,,,unavailable,,,,,,0,alias_map
+48,HKUST,HKUST,23,23,0,0.00228,0.00017,,,unavailable,,,,,,0,alias_map
+49,SPIL,SPIL,23,23,0,0.00228,0.00017,,,unavailable,,,,,,0,alias_map
+50,Morgan Stanley,Morgan Stanley,22,22,0,0.00218,0.00017,,,unavailable,,,,,,suppressed (<5),alias_map
+51,Pegatron,Pegatron,22,22,0,0.00218,0.00017,,,unavailable,,,,,,0,alias_map
+52,AUO,AUO,22,22,0,0.00218,0.00017,,,unavailable,,,,,,0,alias_map
+53,Synopsys,Synopsys,21,21,0,0.00208,0.00016,0.00075,0.75,28000,2025-10-31,global / parent consolidated,https://www.sec.gov/Archives/edgar/data/883241/000088324125000028/snps-20251031.htm,high,TIME: headcount as of 2025-10-31; signatures Nov-Dec 2026,0,alias_map
+54,Broadcom,Broadcom,20,20,0,0.00198,0.00015,0.00061,0.61,33000,2025-11-02,global / parent consolidated,https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm,high,TIME: headcount as of 2025-11-02; signatures Nov-Dec 2026,suppressed (<5),alias_map
+55,EY,EY,20,20,0,0.00198,0.00015,,,unavailable,,,,,,suppressed (<5),alias_map
+56,LinkedIn (Microsoft),LinkedIn (Microsoft),19,19,0,0.00188,0.00014,0.00123,1.23,15500,2026-12-04,global / subsidiary of Microsoft,https://news.linkedin.com/about-us,medium,Subsidiary; already inside Microsoft figure; page undated; TIME: headcount as of 2026-12-04; signatures Nov-Dec 2026,0,alias_map
+57,Adobe,Adobe,19,19,0,0.00188,0.00014,0.00061,0.61,31360,2025-11-28,global / parent consolidated,https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm,high,TIME: headcount as of 2025-11-28; signatures Nov-Dec 2026,0,alias_map
+58,MSI (Micro-Star),MSI (Micro-Star),19,19,0,0.00188,0.00014,,,unavailable,,,,,,0,alias_map
+59,Hugging Face,Hugging Face,18,18,0,0.00178,0.00014,,,unavailable,,,,,,0,alias_map
+60,Columbia University,Columbia University,18,18,0,0.00178,0.00014,,,unavailable,,,,,,0,alias_map
+61,UC Berkeley,UC Berkeley,18,18,0,0.00178,0.00014,,,unavailable,,,,,,0,alias_map
+62,Accenture,Accenture,18,18,0,0.00178,0.00014,,,unavailable,,,,,,suppressed (<5),alias_map
+63,University of Illinois Urbana-Champaign,University of Illinois Urbana-Champaign,17,17,0,0.00168,0.00013,,,unavailable,,,,,,0,alias_map
+64,UCLA,UCLA,17,17,0,0.00168,0.00013,,,unavailable,,,,,,suppressed (<5),alias_map
+65,DBS,DBS,17,17,0,0.00168,0.00013,,,unavailable,,,,,,0,alias_map
+66,ServiceNow,ServiceNow,16,16,0,0.00158,0.00012,,,unavailable,,,,,,0,alias_map
+67,New York University,New York University,16,16,0,0.00158,0.00012,,,unavailable,,,,,,0,alias_map
+68,Nokia,Nokia,16,16,0,0.00158,0.00012,,,unavailable,,,,,,0,alias_map
+69,Marvell,Marvell,16,16,0,0.00158,0.00012,0.00214,2.14,7480,2026-01-31,global / parent consolidated,https://www.sec.gov/Archives/edgar/data/1835632/000183563226000011/mrvl-20260131.htm,high,TIME: headcount as of 2026-01-31; signatures Nov-Dec 2026,0,alias_map
+70,HP,HP,16,16,0,0.00158,0.00012,,,unavailable,,,,,,suppressed (<5),alias_map
+71,Wells Fargo,Wells Fargo,15,15,0,0.00148,0.00011,,,unavailable,,,,,,0,alias_map
+72,Walmart,Walmart,15,15,0,0.00148,0.00011,,,unavailable,,,,,,0,alias_map
+73,Novatek,Novatek,15,15,0,0.00148,0.00011,,,unavailable,,,,,,0,alias_map
+74,Lam Research,Lam Research,15,15,0,0.00148,0.00011,,,unavailable,,,,,,0,alias_map
+75,Phison,Phison,14,14,0,0.00139,0.00011,,,unavailable,,,,,,0,alias_map
+76,PSMC,PSMC,14,14,0,0.00139,0.00011,,,unavailable,,,,,,0,alias_map
+77,GIGABYTE,GIGABYTE,13,13,0,0.00129,0.0001,,,unavailable,,,,,,0,alias_map
+78,PwC,PwC,13,13,0,0.00129,0.0001,,,unavailable,,,,,,0,alias_map
+79,Huawei,Huawei,12,12,0,0.00119,9e-05,,,unavailable,,,,,,0,alias_map
+80,Purdue University,Purdue University,12,12,0,0.00119,9e-05,,,unavailable,,,,,,0,alias_map
+81,Anthropic,Anthropic,12,12,0,0.00119,9e-05,,,unavailable,,,,,,0,alias_map
+82,Zoom,Zoom,11,11,0,0.00109,8e-05,,,unavailable,,,,,,0,alias_map
+83,KLA,KLA,11,11,0,0.00109,8e-05,,,unavailable,,,,,,suppressed (<5),alias_map
+84,Capital One,Capital One,11,11,0,0.00109,8e-05,,,unavailable,,,,,,0,alias_map
+85,Lite-On,Lite-On,11,11,0,0.00109,8e-05,,,unavailable,,,,,,0,alias_map
+86,BMO,BMO,10,10,0,0.00099,8e-05,,,unavailable,,,,,,0,alias_map
+87,Boeing,Boeing,10,10,0,0.00099,8e-05,,,unavailable,,,,,,suppressed (<5),alias_map
+88,SLB,SLB,10,10,0,0.00099,8e-05,,,unavailable,,,,,,0,alias_map
+89,Rutgers University,Rutgers University,10,10,0,0.00099,8e-05,,,unavailable,,,,,,0,alias_map
+90,eBay,eBay,9,9,0,0.00089,7e-05,,,unavailable,,,,,,0,alias_map
+91,Cornell University,Cornell University,9,9,0,0.00089,7e-05,,,unavailable,,,,,,0,alias_map
+92,Cadence,Cadence,9,9,0,0.00089,7e-05,0.00065,0.65,13800,2025-12-31,global / parent consolidated,https://www.sec.gov/Archives/edgar/data/813672/000081367226000016/cdns-20251231.htm,high,TIME: headcount as of 2025-12-31; signatures Nov-Dec 2026,0,alias_map
+93,Ericsson,Ericsson,9,9,0,0.00089,7e-05,,,unavailable,,,,,,suppressed (<5),alias_map
+94,Scotiabank,Scotiabank,8,8,0,0.00079,6e-05,,,unavailable,,,,,,0,alias_map
+95,AbbVie,AbbVie,8,8,0,0.00079,6e-05,,,unavailable,,,,,,0,alias_map
+96,Yahoo,Yahoo,8,8,0,0.00079,6e-05,,,unavailable,,,,,,0,alias_map
+97,Academia Sinica,Academia Sinica,8,8,0,0.00079,6e-05,,,unavailable,,,,,,0,alias_map
+98,HPE,HPE,8,8,0,0.00079,6e-05,0.00012,0.12,67000,2025-10-31,global / parent consolidated,https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm,high,TIME: headcount as of 2025-10-31; signatures Nov-Dec 2026,suppressed (<5),alias_map
+99,Pfizer,Pfizer,7,7,0,0.00069,5e-05,,,unavailable,,,,,,0,alias_map
+100,Teradyne,Teradyne,7,7,0,0.00069,5e-05,,,unavailable,,,,,,0,alias_map
+101,Waymo (Alphabet),Waymo (Alphabet),7,7,0,0.00069,5e-05,,,unavailable,,,,,,0,alias_map
+102,Databricks,Databricks,6,6,0,0.00059,5e-05,,,unavailable,,,,,,0,alias_map
+103,GitHub (Microsoft),GitHub (Microsoft),6,6,0,0.00059,5e-05,,,unavailable,,,,,,0,alias_map
+104,Snowflake,Snowflake,6,6,0,0.00059,5e-05,,,unavailable,,,,,,0,alias_map
+105,MiTAC,MiTAC,6,6,0,0.00059,5e-05,,,unavailable,,,,,,0,alias_map
+106,Sanofi,Sanofi,6,6,0,0.00059,5e-05,,,unavailable,,,,,,0,alias_map
+107,Arm,Arm,6,6,0,0.00059,5e-05,0.00063,0.63,9584,2026-03-31,global / parent consolidated,https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm,high,TIME: headcount as of 2026-03-31; signatures Nov-Dec 2026,0,alias_map
+108,Novartis,Novartis,5,5,0,0.00049,4e-05,,,unavailable,,,,,,0,alias_map
+109,Taipei Veterans General Hospital,Taipei Veterans General Hospital,5,5,0,0.00049,4e-05,,,unavailable,,,,,,0,alias_map
+,Other employers (5 employers with <5 records each),_other,17,,,0.00168,0.00013,,,n/a,,,,,,,rolled_up
