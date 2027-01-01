@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240" role="img" aria-labelledby="t d"><title id="t">Two months on the wall</title><desc id="d">Two torn calendar sheets. November is mostly blank after the first week; December is crowded with red stamps. Symbolic, not data.</desc>
+<path fill="#fff8e8" stroke="#161915" stroke-width="3" d="m22 26 262-6 4 196-12-6-14 8-238-4Z"/>
+<path fill="#161915" d="m318 18 262 8-4 200-250-4-16 6Z"/>
+<text x="36" y="58" font-family="Impact,Arial Black,sans-serif" font-size="28" fill="#161915">NOV</text>
+<text x="334" y="56" font-family="Impact,Arial Black,sans-serif" font-size="28" fill="#fff8e8">DEC</text>
+<g stroke="#161915" stroke-width="1" opacity=".35"><path d="M36 76h236M36 112h236M36 148h236M36 184h236"/></g>
+<g fill="#161915"><rect x="44" y="82" width="26" height="24"/><rect x="78" y="82" width="26" height="24"/><rect x="112" y="82" width="26" height="24" opacity=".5"/></g>
+<g fill="#e63d2e"><circle cx="350" cy="92" r="12"/><circle cx="392" cy="96" r="12"/><circle cx="446" cy="90" r="12"/><circle cx="500" cy="94" r="12"/><circle cx="356" cy="134" r="12"/><circle cx="412" cy="130" r="12"/><circle cx="470" cy="136" r="12"/><circle cx="536" cy="132" r="12"/><circle cx="384" cy="176" r="12"/><circle cx="440" cy="172" r="12"/><circle cx="494" cy="178" r="12"/><circle cx="548" cy="176" r="12"/></g>
+<path d="M520 30c14 8 40 4 46 22" stroke="#b5d34a" stroke-width="5" fill="none"/>
+<text x="440" y="214" font-family="Impact,Arial Black,sans-serif" font-size="22" fill="#b5d34a">BUSY MONTH</text>
+</svg>

@@ -1,0 +1,15 @@
+source,window,current_employee,former_employee,shareholder,supporter,other_or_unlabeled,total,note
+"public records (Dec 4 scrape, createdAt UTC)","All earlier records (Nov 13 – Nov 23, 13:59 UTC)",5324,1174,64812,55700,5658,132668,other = partner + unlabeled; former 1-4 suppressed
+"public records (Dec 4 scrape, createdAt UTC)",Last 24 hours before the announcement,6,1-4,150,88,3,250,other = partner + unlabeled; former 1-4 suppressed
+"public records (Dec 4 scrape, createdAt UTC)","After the announcement (13:59–17:31 UTC, Nov 23)",19,1-4,25,63,4,112,other = partner + unlabeled; former 1-4 suppressed
+campaign API net change,Nov 23 00:39 → 19:49 UTC (straddles the announcement),42,3,158,124,,327,net of additions and removals
+campaign API net change,Nov 23 19:49 → Nov 25 10:04 UTC (entirely after),-1,-1,106,94,,198,net of additions and removals
+campaign API net change,Nov 25 10:04 → Dec 28 (entirely after),-1,-2,-14,-17,,-34,net of additions and removals
+public records per hour,Nov 23 10:00 UTC,0,,,,,8,only total and current-employee shown
+public records per hour,Nov 23 11:00 UTC,0,,,,,7,only total and current-employee shown
+public records per hour,Nov 23 12:00 UTC,0,,,,,9,only total and current-employee shown
+public records per hour,Nov 23 13:00 UTC,0,,,,,7,only total and current-employee shown
+public records per hour,Nov 23 14:00 UTC,13,,,,,53,only total and current-employee shown
+public records per hour,Nov 23 15:00 UTC,3,,,,,32,only total and current-employee shown
+public records per hour,Nov 23 16:00 UTC,2,,,,,20,only total and current-employee shown
+public records per hour,Nov 23 17:00 UTC,1,,,,,7,only total and current-employee shown

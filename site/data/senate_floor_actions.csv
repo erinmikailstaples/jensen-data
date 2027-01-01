@@ -1,0 +1,17 @@
+date,lane,action,method_or_tally,label,source_url
+2026-10-20,Lobbying due,Lobbying reports for Jul–Sep due (20 days after quarter end),statutory deadline,confirmed,https://www.law.cornell.edu/uscode/text/2/1604
+2026-11-12,Petition,Huang resigns,,confirmed,https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f
+2026-11-13,Petition,Petition opens; 91.4% of public records arrive Nov 13–16,"public records, UTC",confirmed,data/timeline_daily.csv
+2026-11-19,Senate floor,Sen. Ricketts speaks on chip manufacturing and A.I.,speech,confirmed,https://www.dailypress.senate.gov/thursday-november-19-2026/
+2026-11-23,Petition,Board reinstates Huang,,confirmed,https://apnews.com/article/nvidia-jensen-huang-chips-china-ai-fce355eac6dd81677f3005578c5c8ca4
+2026-12-03,Senate floor,"Sen. Barrasso speaks on China, NVIDIA and Huang's testimony",speech,confirmed,https://www.dailypress.senate.gov/thursday-december-3-2026/
+2026-12-08,Senate floor,Sen. Blackburn asks consent to pass S. 3301 after speaking on semiconductors; Sen. Rosen objects,"unanimous consent request, objected",confirmed,https://www.dailypress.senate.gov/tuesday-december-8-2026/
+2026-12-16,Senate floor,H.R. 6207 (bars buying certain chipmaking equipment from foreign entities) passes,unanimous consent,confirmed,https://www.senate.gov/legislative/LIS/floor_activity/12_16_2026_Senate_Floor.htm
+2026-12-18,Senate floor,"Cloture on 103 en bloc nominations (S.Res.979), incl. Bessent as IMF/development-bank governor","51–44, roll call 328",confirmed,https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00328.htm
+2026-12-20,Senate floor,S.6088 passes at 4:12 a.m. in the wrap-up list of items agreed to,"unanimous consent, no roll call",confirmed,https://www.senate.gov/legislative/LIS/floor_activity/12_19_2026_Senate_Floor.htm
+2026-12-20,Senate floor,"Nominations package confirmed, 12:46 a.m.","50–47, roll call 331",confirmed,https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00331.htm
+2026-12-21,House & President,House passes S.6088,"331–0, House roll call 382",confirmed,https://clerk.house.gov/Votes/2026382
+2026-12-27,House & President,Trump says he won't sign S.6088 but will let it become law,,reported,https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142
+2027-01-01,House & President,"Deadline to sign or veto, per NBC citing congress.gov",,reported,https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142
+2027-01-03,Senate floor,Senate stands adjourned sine die after the Jan 3 pro forma session,scheduled,confirmed,https://www.dailypress.senate.gov/monday-december-28-2026/
+2027-01-20,Lobbying due,Lobbying reports for Oct–Dec due,statutory deadline,confirmed,https://www.law.cornell.edu/uscode/text/2/1604

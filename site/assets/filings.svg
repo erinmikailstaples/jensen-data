@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" role="img" aria-labelledby="t d"><title id="t">Issues related to</title><desc id="d">A stack of lobbying disclosure forms, each line reading only issues related to, with a red stamp asking WHICH SIDE? Symbolic; no real filing is reproduced.</desc>
+<g stroke="#161915" stroke-width="3">
+<path fill="#e5e0d2" d="m70 40 190-8 8 170-196 6Z"/>
+<path fill="#efeadb" d="m56 30 190 4-4 170-192-4Z"/>
+<path fill="#fff8e8" d="m40 22 196-2 4 176-200 2Z"/>
+</g>
+<text x="56" y="50" font-family="Courier New,monospace" font-size="13" font-weight="bold" fill="#161915">LOBBYING REPORT</text>
+<g font-family="Courier New,monospace" font-size="11" fill="#161915">
+<text x="56" y="78">issues related to…</text><text x="56" y="100">issues related to…</text><text x="56" y="122">issues related to…</text><text x="56" y="144">issues related to…</text><text x="56" y="166">issues related to…</text>
+</g>
+<path d="M50 182h150" stroke="#161915" stroke-width="2"/><text x="56" y="194" font-family="Courier New,monospace" font-size="10" fill="#161915">POSITION: ________</text>
+<g transform="rotate(-7 430 105)"><rect x="300" y="50" width="262" height="104" rx="8" fill="none" stroke="#e63d2e" stroke-width="9"/><text x="431" y="125" text-anchor="middle" font-family="Impact,Arial Black,sans-serif" font-size="50" fill="#e63d2e">WHICH SIDE?</text></g>
+<path d="M300 190h260" stroke="#b5d34a" stroke-width="10"/>
+</svg>

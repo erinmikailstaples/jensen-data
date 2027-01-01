@@ -1,0 +1,15 @@
+*
+!Dockerfile
+!nginx.conf
+!security-headers.conf
+!index.html
+!methods.html
+!404.html
+!styles.css
+!app.js
+!robots.txt
+!sitemap.xml
+!assets/
+!assets/**
+!data/
+!data/**

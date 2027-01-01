@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" role="img" aria-labelledby="t d"><title id="t">Fashionably late</title><desc id="d">A wheatpasted clipboard sign-up sheet with a long column of tally marks that thins out to a few at the bottom, next to a red stamp reading TOO LATE? Symbolic.</desc>
+<rect x="0" y="0" width="600" height="220" fill="#b5d34a" transform="rotate(-1 300 110)"/>
+<path fill="#fff8e8" stroke="#161915" stroke-width="3" d="m46 20 200-6 10 192-214 6Z"/>
+<rect x="116" y="8" width="70" height="20" rx="4" fill="#161915"/>
+<g stroke="#161915" stroke-width="4" stroke-linecap="round">
+<path d="M72 50v20M84 50v20M96 50v20M108 50v20M66 66l50-12M130 50v20M142 50v20M154 50v20M166 50v20M124 66l50-12M188 50v20M200 50v20M212 50v20M224 50v20M182 66l50-12"/>
+<path d="M72 86v20M84 86v20M96 86v20M108 86v20M66 102l50-12M130 86v20M142 86v20M154 86v20M166 86v20M124 102l50-12"/>
+<path d="M72 122v20M84 122v20M96 122v20"/>
+<path d="M72 158v20"/>
+</g>
+<path d="M60 190h170" stroke="#e63d2e" stroke-width="4" stroke-dasharray="8 6"/>
+<g transform="rotate(8 430 110)"><rect x="300" y="56" width="260" height="104" rx="8" fill="#efeadb" stroke="#e63d2e" stroke-width="9"/><text x="430" y="130" text-anchor="middle" font-family="Impact,Arial Black,sans-serif" font-size="54" fill="#e63d2e">TOO LATE?</text></g>
+<text x="300" y="200" font-family="Courier New,monospace" font-size="15" font-weight="bold" fill="#161915">8:59 AM ET · NOV 23</text>
+</svg>

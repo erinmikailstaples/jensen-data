@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" role="img" aria-labelledby="t d"><title id="t">Check it</title><desc id="d">A crumpled flyer with scribbled lines under a big red rubber stamp reading CHECK IT. Symbolic.</desc>
+<path fill="#fff8e8" stroke="#161915" stroke-width="3" d="m40 30 230-12 22 34-8 140-246 10 10-60-16-50Z"/>
+<g stroke="#161915" stroke-width="5" stroke-linecap="round"><path d="M70 66h170M70 92h120M70 118h160M70 144h90"/></g>
+<text x="150" y="182" font-family="Impact,Arial Black,sans-serif" font-size="22" fill="#161915">!!!</text>
+<g transform="rotate(-9 430 110)"><rect x="300" y="60" width="270" height="100" rx="8" fill="none" stroke="#e63d2e" stroke-width="9"/><text x="435" y="133" text-anchor="middle" font-family="Impact,Arial Black,sans-serif" font-size="58" fill="#e63d2e">CHECK IT</text></g>
+<path d="M300 190h260" stroke="#b5d34a" stroke-width="10"/>
+</svg>

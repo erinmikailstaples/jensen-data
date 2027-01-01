@@ -1,9 +1,33 @@
 # Data dictionary and proposed output contract
 
-These are **proposed schemas**, not collected records. Reconcile source fields
+Except for the publication database section below, these are **proposed schemas**,
+not collected records. Reconcile source fields
 and producer outputs before release; document mappings and schema changes.
 Do not create fabricated example people or empty CSVs that imply completed
 collection.
+
+## Publication database
+
+| Table or view | Grain and interpretation |
+| --- | --- |
+| `regulation_gaps` | One row per oversight gap, with evidence, counter-evidence, and source URL |
+| `next_watch` | One row per watch date and event; conditional dates do not imply enactment |
+| `senators_statements` | One row per public statement; `nvidia_money_context` is not evidence of influence |
+| `senate_floor_speeches` | One extracted public Congressional Record passage; a granule and speaker may have more than one |
+| `v_senator_activity`, `v_senator_floor_join` | Statement counts and the floor-speech join by normalized senator name |
+| `social_posts_private_daily` | Private post counts by platform, UTC date, stance, and primary frame; not an individual post table |
+| `v_social_private_platform_totals` | Per-platform counts and engagement from publishable cells plus the suppressed remainder |
+| `data_dictionary`, `build_validation`, `build_meta` | Table descriptions, pass/fail checks, and source checksums |
+
+On aggregate social `cell` rows, `posts` is the group size and `likes`,
+`reposts`, and `replies` are summed counts. Engagement is null for groups
+with fewer than five posts or when the metric is unavailable. A
+`suppressed_remainder` row holds combined engagement for those small groups
+within a platform; its `covers_posts` is already counted in the cell rows and
+must not be added to their `posts`. No post-level or signer-link table is shipped.
+
+The remaining database tables load aggregate site, employer, and institutional
+CSV data; use the `data_dictionary` table for their source paths.
 
 ## Shared conventions
 

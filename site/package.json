@@ -1,0 +1,11 @@
+{
+  "name": "chest-prototype-validation",
+  "private": true,
+  "scripts": {
+    "verify": "node verify-site.mjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.11.0",
+    "playwright": "^1.57.0"
+  }
+}
